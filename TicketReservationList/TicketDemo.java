@@ -3,13 +3,22 @@ package TicketReservationList;
 public class TicketDemo {
 
     public static void main(String[] args) {
-        Ticket T1 = new Ticket(1,"Alex","Star Wars","A14","3:30");
-        Ticket T2 = new Ticket(2,"Tiana","The Odyssey","A12","4:15");
+        Ticket T1 = new Ticket(1,"Alex","Star Wars","A14","15:30");
+        Ticket T2 = new Ticket(2,"Tiana","The Odyssey","A12","16:15");
+        Ticket T3 = new Ticket(3,"Jonas","Harry Potter","C17","17:45");
+        Ticket T4 = new Ticket(4,"Quentin","Training Day","B02","12:30");
+        Ticket T5 = new Ticket(5,"Justin","Avenger Doomsday","D05","13:15");
 
         TicketList Tlst = new TicketList();
         Tlst.addTicket(T1);
-        Tlst.printList();
         Tlst.addTicket(T2);
+        Tlst.addTicket(T3);
+        Tlst.addTicket(T4);
+        Tlst.addTicket(T5);
+        Tlst.printList();
+        Tlst.removeTicket(4);
+        Tlst.printList();
+        System.out.println("Ticket: " + Tlst.findTicket(2).customerName);
         Tlst.printList();
     }
 }

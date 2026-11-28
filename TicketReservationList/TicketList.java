@@ -77,7 +77,11 @@ public class TicketList {
         Ticket temp = head;
 
         while (temp != null ) {
-            System.out.println("Ticket: " + temp.ticketId);
+            System.out.println("Ticket: " + temp.ticketId
+                    + "\nCustomer Name: " + temp.customerName
+                    + "\nMovie Name: " + temp.movieName
+                    + "\nSeat Number: " + temp.seatNumber
+                    + "\nShow Time: " + temp.showTime + "\n");
             temp = temp.next;
         }
     }

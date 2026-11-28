@@ -53,9 +53,10 @@ public class SeatQueue {
         SeatRequest temp = front;
 
         while (temp != null) {
-            System.out.print(temp.movieName);
+            System.out.println("Movie Name: " + temp.movieName
+                    + " \nCustomer Id: " + temp.customerId
+                    + "\nRequest Time: " + temp.requestTime + "\n");
             temp = temp.next;
         }
-        System.out.println();
     }
 }
