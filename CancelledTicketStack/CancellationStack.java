@@ -8,12 +8,12 @@ public class CancellationStack {
         top = null;
     }
 
-    void push(CancellationRecord record) {
+    public void push(CancellationRecord record) {
         record.next = top;
         top = record;
     }
 
-    CancellationRecord pop() {
+    public CancellationRecord pop() {
         CancellationRecord removedRecord = top;
         top = top.next;
         return removedRecord;
@@ -23,7 +23,7 @@ public class CancellationStack {
         return top;
     }
 
-    void printStack() {
+    public void printStack() {
         CancellationRecord temp = top;
         while (temp != null) {
             System.out.printf("\n --- Cancellation Stack ---\n" +
