@@ -3,11 +3,11 @@ package TicketReservationList;
 public class TicketDemo {
 
     public static void main(String[] args) {
-        Ticket T1 = new Ticket(1,"Alex","Star Wars","A14","15:30");
-        Ticket T2 = new Ticket(2,"Tiana","The Odyssey","A12","16:15");
-        Ticket T3 = new Ticket(3,"Jonas","Harry Potter","C17","17:45");
-        Ticket T4 = new Ticket(4,"Quentin","Training Day","B02","12:30");
-        Ticket T5 = new Ticket(5,"Justin","Avenger Doomsday","D05","13:15");
+        Ticket T1 = new Ticket(1,"Alex","Star Wars","A14","1530");
+        Ticket T2 = new Ticket(2,"Tiana","The Odyssey","A12","1615");
+        Ticket T3 = new Ticket(3,"Jonas","Harry Potter","C17","1745");
+        Ticket T4 = new Ticket(4,"Quentin","Training Day","B02","1230");
+        Ticket T5 = new Ticket(5,"Justin","Avenger Doomsday","D05","1315");
 
         TicketList Tlst = new TicketList();
         Tlst.addTicket(T1);
@@ -19,6 +19,9 @@ public class TicketDemo {
         Tlst.removeTicket(4);
         Tlst.printList();
         System.out.println("Ticket: " + Tlst.findTicket(2).customerName);
+        Tlst.printList();
+        Tlst.selectionSort();
+        System.out.println("--- Selection Sort ---");
         Tlst.printList();
     }
 }

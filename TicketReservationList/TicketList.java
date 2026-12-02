@@ -86,4 +86,44 @@ public class TicketList {
         }
     }
 
+    public void selectionSort() {
+        Ticket current = head;
+
+        while (current != null) {
+            Ticket minTicket = current;
+
+            Ticket nextTicket = current.next;
+
+            while (nextTicket != null) {
+                if (Integer.parseInt(nextTicket.showTime) < Integer.parseInt(minTicket.showTime)) {
+                    minTicket = nextTicket;
+                }
+                nextTicket = nextTicket.next;
+            }
+
+            Ticket temp = current;
+            current.next = minTicket;
+            minTicket.next = temp;
+
+            current = current.next;
+        }
+    }
+
+    public void insertionSort() {
+        if (head == null) {return;}
+
+        Ticket temp = head;
+
+        while (temp != null) {
+            Ticket after = temp.next;
+            while (after != null &&
+                    Integer.parseInt(temp.showTime) > Integer.parseInt(after.showTime)) {
+                Ticket cur = temp;
+                temp = after;
+                after = cur;
+            }
+            temp = temp.next;
+        }
+    }
+
 }
