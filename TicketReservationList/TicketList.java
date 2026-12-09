@@ -33,6 +33,11 @@ public class TicketList {
             return;
         }
 
+        if (head.ticketId == id) {
+            head = head.next;
+            return;
+        }
+
         Ticket temp = head;
 
         while (temp.next != null && temp.next.ticketId != id) {
@@ -40,11 +45,6 @@ public class TicketList {
         }
 
         if (temp.next == null) {
-            return;
-        }
-
-        if (temp == head) {
-            head = head.next;
             return;
         }
 
@@ -111,23 +111,6 @@ public class TicketList {
         }
 
         head = sorted.head;
-    }
-
-    public void insertionSort() {
-        if (head == null) {return;}
-
-        Ticket temp = head;
-
-        while (temp != null) {
-            Ticket after = temp.next;
-            while (after != null &&
-                    Integer.parseInt(temp.showTime) > Integer.parseInt(after.showTime)) {
-                Ticket cur = temp;
-                temp = after;
-                after = cur;
-            }
-            temp = temp.next;
-        }
     }
 
 }
