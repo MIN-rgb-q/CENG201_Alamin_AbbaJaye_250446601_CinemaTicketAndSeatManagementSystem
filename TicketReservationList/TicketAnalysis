@@ -1,0 +1,26 @@
+The ticket reservation list i created uses a singly linked list to store
+and manage ticket reservations. Each object contains information and a
+reference to the next ticket list, which are called node or a Ticket in
+this system/ The ticketlist class objects are accessed from a head reference.
+
+The addTicket() method has a best case time complexity of 0(1) when the list
+is empty because the new ticket will be assigned to the head node and returns.
+However when the list has objects within the method traverses the list until
+it reaches the node at the end called the tail, therefore making the worst case
+time complexity O(n).
+
+The removeTicket() method has a best case time complexity of O(1) when the list
+is empty or the ticket is the head. However when the list has objects within the
+method may have to traverse the whole list if the ticket we are looking for
+is the final ticket in the list, giving it a worst case complexity of O(n)
+
+The find ticket method follows a  similar path as removeTicket so the best case
+time complexity is O(1) and a worse case time complexity of O(n) depending on
+position of the ticket we want to find.
+
+A linked list is suitable here because the number of reservations can change
+as customers cancel and purchase tickets, with linked list you can inset and
+remove without shifting other elements or requiring a storage capacity that is
+already set like an arrays. Each operation has a space complexity of O(1), while
+the complete list requires O(n)
+
