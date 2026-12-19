@@ -1,0 +1,21 @@
+A stack is suitable here because it follows LIFO(Last In First Out)
+ principle.This principle ensures that the most recently added cancellation
+ record is the first record available for removal or inspection.
+
+ Undo operations are suitable in stacks because it provides an mechanism
+ for accessing the most recent addition. ex: if tickets A B C are cancelled
+ in that order ticket C will be located at the top of the stack. An undo
+ operation would therefore just immediately access the last one put into
+ the stack by accessing the top which would C and then it would follow with
+ B then A last.
+
+Stack is made using a singly linked list with a top. the push() method
+insets a new cancellation record at the beginning of the linked list while
+pop() removes the current top. The peek() method checks the most recent
+cancellation without removing it. All three have time complexity of
+O(1) because they require only a consant number of operations.
+
+if queue was used instead cancellation records would be processed according
+to FIFO(FIrst In First Out). This would mean the oldest or the first one
+put in would be the first one processed making it unsuitable for undo
+operations.

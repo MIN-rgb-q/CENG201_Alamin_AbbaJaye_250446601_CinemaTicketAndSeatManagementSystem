@@ -1,0 +1,20 @@
+A queue is useful for managing customers waiting for available seats in a
+cinema because it follows the FIFO principle which ensures the customer who
+enters the queue first is also the one who is processed and attended to first.
+
+In a waiting/reservation system maintaining a fair order is important to keep
+customers satisfied. ex if 3 customers came at different times the first one
+to arrive should be the first served and the last should be served last
+
+I implemented the queue using a linked list with a front and rear reference.
+The front reference is used to identify the customer who will be processed
+next, while rear reference the most recently added customer. This allows both
+enqueue and dequeue to be performed in O(1) time because none of the two
+methods requires traversing the entire queue.
+
+if stack was used the last customer in would be the first out which would be
+completely unfair to the customers who reserved earlier. ex if 3 customers
+came at different times the first one is served last and the last one served
+first which would be completely unfair to the customers who waited longer
+.Therefore a queue provides a more suitable predictable structure for
+managing requests in FIFO/arrival order.

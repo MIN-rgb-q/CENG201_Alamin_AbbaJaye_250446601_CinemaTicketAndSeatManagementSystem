@@ -1,0 +1,37 @@
+I selected Selection sort for the organization of my cinema tickets
+because it is a simple and straightforward with predicatable behaviour.
+Although sorting algorithms such as merge sort would provide better
+performance for larger datasets due to its O(n log n) time complexity,
+selection sort is much more reasonable for me here because this is a
+small scale cinema with a small dataset. I also considered insertion
+sort because of it O(n) best case complexity but decided upon selection
+due to its much simpler and easier to implement logic considering the small
+number of reservation the performance wouldnt be too impactful.
+
+Selection sorts main principle is to repeatedly locate the smallest
+value in the given data and place it in its correct position, the
+algorithm begins by creating an empty sorted linked list. during each
+iteration it assumes that the first ticket in the unsorted list contains
+the earliest show time. it then traverses through the remaining tickets
+in the unsorted list and compares their show times with the
+current smallest value.Whenever an earlier show time is discovered the
+last min(variable name) and its prev(variable name) reference are
+updated. After the traversal is completed the minimum ticket is disconected
+from the original linked list and appended to added into the sorted linked list.
+This process continues until the original list is empty
+
+The number of showtime comparisons performed by selection sort follows
+(n-1) + (n-2) + ... + 2 + 1 using the arithemetic summation formula
+the total number of comparisons becomes
+ (n(n-1))/2
+Thefore for all cases of Selection sort the time complexity is
+O(n^2) even when tickets are already sorted. The algorithm must
+examine each one of the tickets to identify a minimum
+
+The addTicket() method traverses the sorted linked list whenever a ticket
+is added, increasing the work load while keeping the overall time
+complexity at O(n^2)
+
+the space complexity is O(1) because the algorithm reuses existing nodes
+and requires only a constant number of references and one linked list
+object
