@@ -1,9 +1,9 @@
 The ticket reservation list i created uses a singly linked list to store
 and manage ticket reservations. Each object contains information and a
-reference to the next ticket list, which are called node or a Ticket in
-this system/ The ticketlist class objects are accessed from a head reference.
+reference to the next ticket, Each Ticket object acts as a node in this system.
+The TicketList class objects are accessed from a head reference.
 
-The addTicket() method has a best case time complexity of 0(1) when the list
+The addTicket() method has a best case time complexity of O(1) when the list
 is empty because the new ticket will be assigned to the head node and returns.
 However when the list has objects within the method traverses the list until
 it reaches the node at the end called the tail, therefore making the worst case

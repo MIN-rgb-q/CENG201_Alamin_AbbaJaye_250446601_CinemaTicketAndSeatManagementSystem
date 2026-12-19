@@ -4,7 +4,7 @@ public class CancellationStack {
 
     CancellationRecord top;
 
-    CancellationStack() {
+   public CancellationStack() {
         top = null;
     }
 
@@ -25,10 +25,10 @@ public class CancellationStack {
 
     public void printStack() {
         CancellationRecord temp = top;
+        System.out.println("--- Cancellation Stack ---");
         while (temp != null) {
-            System.out.printf("\n --- Cancellation Stack ---\n" +
-                    " TicketId: %d \n Customer Name: %s \n " +
-                    "Cancellation Time: %d",temp.ticketId,temp.customerName,temp.cancellationTime);
+            System.out.printf("\n TicketId: %d \n Customer Name: %s \n " +
+                    "Cancellation Time: %d \n",temp.ticketId,temp.customerName,temp.cancellationTime);
             temp = temp.next;
         }
     }

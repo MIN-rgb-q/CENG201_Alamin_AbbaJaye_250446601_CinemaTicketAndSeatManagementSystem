@@ -5,7 +5,7 @@ public class TicketList {
     //instance variable
     private Ticket head;
 
-    TicketList() {
+    public TicketList() {
         head = null;
     }
 
@@ -75,6 +75,7 @@ public class TicketList {
         }
         //temporary variable
         Ticket temp = head;
+        System.out.println("--- Ticket List ---");
 
         while (temp != null ) {
             System.out.println("Ticket: " + temp.ticketId

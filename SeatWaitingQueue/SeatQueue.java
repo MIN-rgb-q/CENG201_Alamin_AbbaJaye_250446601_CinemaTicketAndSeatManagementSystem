@@ -51,7 +51,7 @@ public class SeatQueue {
         }
 
         SeatRequest temp = front;
-
+        System.out.println("--- Seatinh Queue ---");
         while (temp != null) {
             System.out.println("Movie Name: " + temp.movieName
                     + " \nCustomer Id: " + temp.customerId

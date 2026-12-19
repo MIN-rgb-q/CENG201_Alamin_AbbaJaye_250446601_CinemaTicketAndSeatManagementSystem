@@ -10,7 +10,7 @@ public class Ticket {
     String showTime;
     Ticket next;
 
-    Ticket(int ticketId,String customerName,String movieName,String seatNumber,String showTime) {
+    public Ticket(int ticketId,String customerName,String movieName,String seatNumber,String showTime) {
         this.ticketId = ticketId;
         this.customerName = customerName;
         this.movieName = movieName;

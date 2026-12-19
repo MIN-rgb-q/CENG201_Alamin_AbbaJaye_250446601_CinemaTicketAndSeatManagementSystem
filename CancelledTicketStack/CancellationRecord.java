@@ -6,7 +6,7 @@ public class CancellationRecord {
     long cancellationTime;
     CancellationRecord next;
 
-    CancellationRecord(int ticketId,String customerName,long cancellationTime) {
+    public CancellationRecord(int ticketId,String customerName,long cancellationTime) {
         this.ticketId = ticketId;
         this.customerName = customerName;
         this.cancellationTime = cancellationTime;
