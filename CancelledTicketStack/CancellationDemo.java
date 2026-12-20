@@ -5,11 +5,11 @@ public class CancellationDemo {
     public static void main(String[] args) {
         CancellationStack newStack = new CancellationStack();
 
-        CancellationRecord rec1 = new CancellationRecord(1,"Rachel",503040);
-        CancellationRecord rec2 = new CancellationRecord(2,"Zara",590330);
-        CancellationRecord rec3 = new CancellationRecord(3,"Laura",590331);
-        CancellationRecord rec4 = new CancellationRecord(4,"Samuel",590332);
-        CancellationRecord rec5 = new CancellationRecord(5,"David",590333);
+        CancellationRecord rec1 = new CancellationRecord(1,"Rachel",1345);
+        CancellationRecord rec2 = new CancellationRecord(2,"Zara",1855);
+        CancellationRecord rec3 = new CancellationRecord(3,"Laura",1340);
+        CancellationRecord rec4 = new CancellationRecord(4,"Samuel",2050);
+        CancellationRecord rec5 = new CancellationRecord(5,"David",1530);
 
         newStack.push(rec1);
         newStack.push(rec2);

@@ -15,13 +15,8 @@ public class TicketDemo {
         Tlst.addTicket(T3);
         Tlst.addTicket(T4);
         Tlst.addTicket(T5);
-        Tlst.printList();
         Tlst.removeTicket(4);
-        Tlst.printList();
         System.out.println("Ticket: " + Tlst.findTicket(2).customerName);
-        Tlst.printList();
-        Tlst.selectionSort();
-        System.out.println("--- Selection Sort ---");
         Tlst.printList();
     }
 }

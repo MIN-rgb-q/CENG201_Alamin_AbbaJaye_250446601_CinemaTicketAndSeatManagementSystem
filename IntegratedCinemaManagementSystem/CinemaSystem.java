@@ -34,7 +34,7 @@ public class CinemaSystem {
     void printAll() {
         tl.printList();
         System.out.println();
-        sq.Print();
+        sq.printQueue();
         System.out.println();
         cs.printStack();
     }

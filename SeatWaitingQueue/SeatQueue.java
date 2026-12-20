@@ -22,6 +22,7 @@ public class SeatQueue {
             return;
         }
 
+        ++size;
         rear.next = newRequest;
         rear = newRequest;
     }
@@ -40,18 +41,18 @@ public class SeatQueue {
         return removedRequest;
     }
 
-    public int Size() {
+    public int size() {
         return size;
     }
 
-    public void Print() {
+    public void printQueue() {
         if (size == 0) {
             System.out.println("EmptyQueue");
             return;
         }
 
         SeatRequest temp = front;
-        System.out.println("--- Seatinh Queue ---");
+        System.out.println("--- Seating Queue ---");
         while (temp != null) {
             System.out.println("Movie Name: " + temp.movieName
                     + " \nCustomer Id: " + temp.customerId
