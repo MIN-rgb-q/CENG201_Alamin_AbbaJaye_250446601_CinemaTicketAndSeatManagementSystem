@@ -1,0 +1,57 @@
+--- Seating Queue ---
+Movie Name: Casino Royale
+Customer Id: 1
+Request Time: 1340
+
+Movie Name: Superman
+Customer Id: 2
+Request Time: 1220
+
+Movie Name: Jaws
+Customer Id: 3
+Request Time: 1530
+
+Movie Name: Clayface
+Customer Id: 4
+Request Time: 1420
+
+Movie Name: SkyFall
+Customer Id: 5
+Request Time: 1345
+
+Movie Name: The Batman
+Customer Id: 6
+Request Time: 1545
+
+Movie Name: Wolf Of Wall Street
+Customer Id: 7
+Request Time: 1215
+
+Movie Name: Avatar
+Customer Id: 8
+Request Time: 1515
+
+
+
+------------ After Removal -----------
+Movie Name: Clayface
+Customer Id: 4
+Request Time: 1420
+
+Movie Name: SkyFall
+Customer Id: 5
+Request Time: 1345
+
+Movie Name: The Batman
+Customer Id: 6
+Request Time: 1545
+
+Movie Name: Wolf Of Wall Street
+Customer Id: 7
+Request Time: 1215
+
+Movie Name: Avatar
+Customer Id: 8
+Request Time: 1515
+
+

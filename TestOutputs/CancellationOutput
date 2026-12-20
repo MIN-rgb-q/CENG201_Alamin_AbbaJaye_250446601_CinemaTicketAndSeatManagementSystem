@@ -1,0 +1,37 @@
+--- Cancellation Stack ---
+
+ TicketId: 5
+ Customer Name: David
+ Cancellation Time: 1530
+
+ TicketId: 4
+ Customer Name: Samuel
+ Cancellation Time: 2050
+
+ TicketId: 3
+ Customer Name: Laura
+ Cancellation Time: 1340
+
+ TicketId: 2
+ Customer Name: Zara
+ Cancellation Time: 1855
+
+ TicketId: 1
+ Customer Name: Rachel
+ Cancellation Time: 1345
+
+
+------------ After Removal -----------
+
+ TicketId: 3
+ Customer Name: Laura
+ Cancellation Time: 1340
+
+ TicketId: 2
+ Customer Name: Zara
+ Cancellation Time: 1855
+
+ TicketId: 1
+ Customer Name: Rachel
+ Cancellation Time: 1345
+

@@ -1,0 +1,139 @@
+--- Ticket List ---
+Ticket: 1
+Customer Name: Alex
+Movie Name: Star Wars
+Seat Number: A14
+Show Time: 1530
+
+Ticket: 2
+Customer Name: Tiana
+Movie Name: The Odyssey
+Seat Number: A12
+Show Time: 1615
+
+Ticket: 3
+Customer Name: Jonas
+Movie Name: Harry Potter
+Seat Number: C17
+Show Time: 1745
+
+Ticket: 4
+Customer Name: Quentin
+Movie Name: Training Day
+Seat Number: B02
+Show Time: 1230
+
+Ticket: 5
+Customer Name: Justin
+Movie Name: Avengers Doomsday
+Seat Number: D05
+Show Time: 1315
+
+Ticket: 6
+Customer Name: Rachel
+Movie Name: Interstellar
+Seat Number: B11
+Show Time: 2030
+
+Ticket: 7
+Customer Name: Samuel
+Movie Name: The Dark Knight
+Seat Number: F09
+Show Time: 1045
+
+Ticket: 8
+Customer Name: Zara
+Movie Name: Inception
+Seat Number: E16
+Show Time: 1900
+
+Ticket: 9
+Customer Name: David
+Movie Name: Spider-Man
+Seat Number: A08
+Show Time: 1415
+
+Ticket: 10
+Customer Name: Laura
+Movie Name: The Batman
+Seat Number: C03
+Show Time: 1530
+
+
+--- Seating Queue ---
+Movie Name: Training Day
+Customer Id: 5
+Request Time: 1130
+
+
+--- Cancellation Stack ---
+
+ TicketId: 7
+ Customer Name: Samuel
+ Cancellation Time: 1215
+
+ TicketId: 3
+ Customer Name: Jonas
+ Cancellation Time: 1200
+
+--- Selection Sort ---
+Ticket: 7
+Customer Name: Samuel
+Movie Name: The Dark Knight
+Seat Number: F09
+Show Time: 1045
+
+Ticket: 4
+Customer Name: Quentin
+Movie Name: Training Day
+Seat Number: B02
+Show Time: 1230
+
+Ticket: 5
+Customer Name: Justin
+Movie Name: Avengers Doomsday
+Seat Number: D05
+Show Time: 1315
+
+Ticket: 9
+Customer Name: David
+Movie Name: Spider-Man
+Seat Number: A08
+Show Time: 1415
+
+Ticket: 1
+Customer Name: Alex
+Movie Name: Star Wars
+Seat Number: A14
+Show Time: 1530
+
+Ticket: 10
+Customer Name: Laura
+Movie Name: The Batman
+Seat Number: C03
+Show Time: 1530
+
+Ticket: 2
+Customer Name: Tiana
+Movie Name: The Odyssey
+Seat Number: A12
+Show Time: 1615
+
+Ticket: 3
+Customer Name: Jonas
+Movie Name: Harry Potter
+Seat Number: C17
+Show Time: 1745
+
+Ticket: 8
+Customer Name: Zara
+Movie Name: Inception
+Seat Number: E16
+Show Time: 1900
+
+Ticket: 6
+Customer Name: Rachel
+Movie Name: Interstellar
+Seat Number: B11
+Show Time: 2030
+

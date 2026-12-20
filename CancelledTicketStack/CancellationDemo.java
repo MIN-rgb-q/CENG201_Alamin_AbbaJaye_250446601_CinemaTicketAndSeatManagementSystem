@@ -16,6 +16,7 @@ public class CancellationDemo {
         newStack.push(rec3);
         newStack.push(rec4);
         newStack.push(rec5);
+        System.out.println("--- Cancellation Stack ---");
         newStack.printStack();
 
         newStack.pop();

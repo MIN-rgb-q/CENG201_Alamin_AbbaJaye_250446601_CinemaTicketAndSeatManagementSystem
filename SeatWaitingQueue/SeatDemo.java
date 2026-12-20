@@ -21,11 +21,13 @@ public class SeatDemo {
         sq.enqueue(sr6);
         sq.enqueue(sr7);
         sq.enqueue(sr8);
+        System.out.println("--- Seating Queue ---");
+        sq.printQueue();
 
         sq.dequeue();
         sq.dequeue();
         sq.dequeue();
-        System.out.println("--- Seating Queue ---");
+        System.out.println("\n\n------------ After Removal -----------");
         sq.printQueue();
     }
 }
