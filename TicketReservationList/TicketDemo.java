@@ -16,7 +16,13 @@ public class TicketDemo {
         Tlst.addTicket(T4);
         Tlst.addTicket(T5);
         Tlst.removeTicket(4);
-        System.out.println("Ticket: " + Tlst.findTicket(2).customerName);
+        Ticket found = Tlst.findTicket(2);
+        if (found != null) {
+            System.out.println("Ticket: " + Tlst.findTicket(2).customerName);
+        } else {
+            System.out.println("Ticket not found");
+        }
+        System.out.println("\n--- Ticket List ---");
         Tlst.printList();
     }
 }

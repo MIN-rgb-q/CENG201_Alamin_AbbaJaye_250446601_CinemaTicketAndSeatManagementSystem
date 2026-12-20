@@ -14,18 +14,18 @@ public class CancellationStack {
     }
 
     public CancellationRecord pop() {
-        CancellationRecord removedRecord = top;
+       if (top == null) {return null;}
+       CancellationRecord removedRecord = top;
         top = top.next;
         return removedRecord;
     }
 
-    CancellationRecord peek() {
+    public CancellationRecord peek() {
         return top;
     }
 
     public void printStack() {
         CancellationRecord temp = top;
-        System.out.println("--- Cancellation Stack ---");
         while (temp != null) {
             System.out.printf("\n TicketId: %d \n Customer Name: %s \n " +
                     "Cancellation Time: %d \n",temp.ticketId,temp.customerName,temp.cancellationTime);

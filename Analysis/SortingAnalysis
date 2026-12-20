@@ -15,7 +15,7 @@ iteration it assumes that the first ticket in the unsorted list contains
 the earliest show time. it then traverses through the remaining tickets
 in the unsorted list and compares their show times with the
 current smallest value.Whenever an earlier show time is discovered the
-last min(variable name) and its prev(variable name) reference are
+minimum ticket reference(minTicket) and its previous reference (lastMin) are
 updated. After the traversal is completed the minimum ticket is disconected
 from the original linked list and appended to added into the sorted linked list.
 This process continues until the original list is empty

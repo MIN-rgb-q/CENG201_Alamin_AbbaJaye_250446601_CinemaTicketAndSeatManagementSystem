@@ -32,6 +32,7 @@ public class SeatQueue {
         if (size == 0) {return null;}
         SeatRequest removedRequest = front;
         front = front.next;
+        removedRequest.next = null;
 
         if (front == null) {
             rear = null;
@@ -52,7 +53,7 @@ public class SeatQueue {
         }
 
         SeatRequest temp = front;
-        System.out.println("--- Seating Queue ---");
+
         while (temp != null) {
             System.out.println("Movie Name: " + temp.movieName
                     + " \nCustomer Id: " + temp.customerId

@@ -25,6 +25,7 @@ public class SeatDemo {
         sq.dequeue();
         sq.dequeue();
         sq.dequeue();
+        System.out.println("--- Seating Queue ---");
         sq.printQueue();
     }
 }

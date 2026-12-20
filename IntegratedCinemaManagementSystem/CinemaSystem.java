@@ -13,10 +13,10 @@ public class CinemaSystem {
     SeatQueue sq;
     CancellationStack cs;
 
-    CinemaSystem(TicketList tl, SeatQueue sq, CancellationStack cs) {
-        this.tl = tl;
-        this.sq = sq;
-        this.cs = cs;
+    CinemaSystem() {
+        this.tl = new TicketList();
+        this.sq = new SeatQueue();
+        this.cs = new CancellationStack();
     }
 
     void addTicket(Ticket ticket) {
@@ -31,13 +31,24 @@ public class CinemaSystem {
         cs.push(record);
     }
 
+    SeatRequest processWaitingCustomer() {
+        return sq.dequeue();
+    }
+
     void printAll() {
+        System.out.println("--- Ticket List ---");
         tl.printList();
         System.out.println();
+        System.out.println("--- Seating Queue ---");
         sq.printQueue();
         System.out.println();
+        System.out.println("--- Cancellation Stack ---");
         cs.printStack();
     }
 
+    void selectionSort() {
+        tl.selectionSort();
+        tl.printList();
+    }
 
 }

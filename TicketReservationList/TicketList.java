@@ -17,6 +17,11 @@ public class TicketList {
             return;
         }
 
+        if (findTicket(t.ticketId) != null) {
+            System.out.println("Duplicate ticket ID found: " + t.ticketId);
+            return;
+        }
+
        Ticket temp = head;
 
         while (temp.next != null) {
@@ -53,7 +58,7 @@ public class TicketList {
 
     public Ticket findTicket(int id) {
         if (head == null) {
-            System.out.println("Can't remove from an empty list");
+            System.out.println("Can't search an empty list");
             return null;
         }
 
@@ -75,7 +80,6 @@ public class TicketList {
         }
         //temporary variable
         Ticket temp = head;
-        System.out.println("--- Ticket List ---");
 
         while (temp != null ) {
             System.out.println("Ticket: " + temp.ticketId
