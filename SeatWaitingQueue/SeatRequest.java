@@ -1,5 +1,6 @@
 package SeatWaitingQueue;
 
+//Responsible for creating nodes
 public class SeatRequest {
 
     int customerId;
